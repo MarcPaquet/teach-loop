@@ -60,6 +60,8 @@ The learner can also jump mid-unit. Follow them, and mark that unit `(partial)` 
 
 ### The explore note: one home per subject
 
+**One paragraph = one line.** Never hard-wrap prose in a note, including inside callouts and list items: Obsidian shows every line break. Code blocks keep their own lines.
+
 Path: `subjects/<subject>/<kebab-topic>.md`, with the same rules for subject folders as teacher (reuse existing ones). Template: `templates/explore.md` in this folder. Frontmatter:
 
 - `type: explore`, `status: explored`, `tracks` (the tracks the subject serves, as for a lesson; `[]` when none), `created`, `updated`, and `next` (the jumps offered, or "promote to a lesson").

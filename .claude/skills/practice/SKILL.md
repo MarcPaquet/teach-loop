@@ -124,6 +124,7 @@ Each miss gets a type, taken from their reasoning and from what the hints change
 
 One note per session, from `templates/practice.md`. The slug names the material (`<topic>`, `<topic>-and-<topic>`). Chat is for the working; the note is the record the learner can re-test on later.
 
+- **One paragraph = one line.** Never hard-wrap prose in a note, including inside callouts and list items: Obsidian shows every line break. Code blocks keep their own lines.
 - **Frontmatter:** `type: practice`, `lessons` (wikilinks to the lesson notes practiced), `tracks` (union of those lessons' tracks), `status` (`in-progress` / `done`), `created`, `updated`, `retests_owed` (a count), `next`.
 - **Before the learner answers, the note shows only the problem and the hints.** No target, no form, nothing that names the idea.
 - **Result callout:**

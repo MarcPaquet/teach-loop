@@ -118,7 +118,7 @@ Each miss gets a type, taken from their reasoning and from what the hints change
 
 **Ending a problem.** A problem ends at a solve, at H4, or when the learner says "skip" or "show me". Add the result callout (format below) with the model solution copied word for word from the hidden key, give a one-line verdict in chat, and end the turn without posing anything new.
 
-**Between problems,** the teacher's pause rule applies (*Quizzes*): one line naming what comes next, then wait for "next". If they ask about the problem that just ended, answer it, then wait again.
+**Between problems,** the teacher's pause rule applies (*Quizzes*): one line naming what comes next, then wait for "next". If they ask about the problem that just ended, answer it in one or two sentences plus one real-life example (more only if they ask), then wait again. An H4 answer is kept that short too.
 
 ## The practice note: `practice/<YYYY-MM-DD>-<slug>.md`
 

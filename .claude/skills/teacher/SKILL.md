@@ -109,6 +109,8 @@ Each step is three moves, one question per turn: the learner attempts it, you ex
 
 What the check shows sets the next move, read together with the learner's confidence (*Confidence*, below). Right: go on. Missed: the step didn't take. Find out why, repair it, then pose a new check on a different case (never the same question twice) before anything else rests on it. The repair is part of the step, not a new one, so it goes straight to that fresh check with no attempt of its own.
 
+**A repair after a miss is short:** one or two sentences aimed at the model the miss shows, plus one real-life example; more only if the learner asks.
+
 Most checks have one right answer and are quizzes. When *how* the learner reasons matters more than whether they arrive, use an open explain-back (`> [!question] Explain-back`). Both test learning in the moment. Bringing an idea back days later, from cues that don't name it, is the `practice` skill's job; stress-testing a plan or decision belongs to a separate skill, if one is installed.
 
 ## Quizzes — graded, and shown live in the note
